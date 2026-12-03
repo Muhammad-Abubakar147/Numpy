@@ -38,3 +38,27 @@ This repository is organized around a progressive learning path:
 | **Array Transformation** | Reshaping and array manipulation |
 
 ---
+
+## 🗂️ Repository Structure
+
+```text
+Numpy/
+│
+├── Aggregation-2d-array/
+│
+├── Aggregation-function/
+│
+├── Array-Attributes/
+│
+├── Array/
+│
+├── Built-in-function/
+│
+├── Full Concept of array/
+│
+├── Indexing/Slicing/
+│
+├── Reshape and manipulation/
+│
+└── Python.py
+```
