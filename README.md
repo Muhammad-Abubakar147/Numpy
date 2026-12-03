@@ -104,3 +104,13 @@ By exploring this repository, you can learn how to:
 - Build a foundation for data science and machine learning workflows  
 
 ---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language used for the examples |
+| NumPy | Numerical computing and array operations |
+| Jupyter / Python | Practical implementation and experimentation |
+
+---
