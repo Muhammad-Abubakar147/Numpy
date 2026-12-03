@@ -89,3 +89,18 @@ Numpy/
 - Built-in NumPy functions  
 
 ---
+
+## 🎯 Learning Objectives
+
+By exploring this repository, you can learn how to:
+
+- Create and work with NumPy arrays  
+- Understand important array attributes  
+- Access array elements using indexing and slicing  
+- Perform aggregation operations on arrays  
+- Work with aggregation operations on 2D arrays  
+- Reshape and manipulate arrays effectively  
+- Use built-in NumPy functions in practical examples  
+- Build a foundation for data science and machine learning workflows  
+
+---
