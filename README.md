@@ -62,3 +62,17 @@ Numpy/
 │
 └── Python.py
 ```
+
+| Folder / File | Purpose |
+|---|---|
+| `Aggregation-2d-array/` | Practical examples of aggregation operations on two-dimensional arrays. |
+| `Aggregation-function/` | Examples demonstrating NumPy aggregation functions. |
+| `Array-Attributes/` | Exploration of important NumPy array attributes. |
+| `Array/` | Fundamental examples related to NumPy arrays. |
+| `Built-in-function/` | Practice with useful built-in NumPy functions. |
+| `Full Concept of array/` | Broader examples covering the core concept of arrays. |
+| `Indexing/Slicing/` | Examples of accessing and selecting data using indexing and slicing. |
+| `Reshape and manipulation/` | Practice with reshaping and manipulating NumPy arrays. |
+| `Python.py` | Python file containing practical NumPy examples. |
+
+---
