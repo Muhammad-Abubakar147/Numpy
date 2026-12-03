@@ -24,3 +24,17 @@ It contains hands-on examples covering core NumPy concepts, including array crea
 NumPy is widely used because it provides efficient multidimensional arrays and numerical operations that form the foundation for many data science and machine learning tools in Python.
 
 ---
+
+## 🗺️ Learning Roadmap
+
+This repository is organized around a progressive learning path:
+
+| Learning Area | Topics Covered |
+|---|---|
+| **Array Fundamentals** | Array creation, initialization, and the full concept of arrays |
+| **Array Properties** | Array attributes and built-in functions |
+| **Data Access** | Indexing and slicing |
+| **Numerical Operations** | Aggregation functions and aggregation on 2D arrays |
+| **Array Transformation** | Reshaping and array manipulation |
+
+---
