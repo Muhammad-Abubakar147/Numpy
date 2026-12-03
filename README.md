@@ -14,3 +14,13 @@
 </div>
 
 ---
+
+## 📌 About This Repository
+
+This repository documents my practical learning journey with **NumPy**, one of the foundational Python libraries for numerical computing and data science.
+
+It contains hands-on examples covering core NumPy concepts, including array creation, array attributes, indexing, slicing, aggregation operations, reshaping, array manipulation, and built-in functions. The goal is to develop a strong practical understanding of how NumPy works before applying it to data analysis, machine learning, and artificial intelligence workflows.
+
+NumPy is widely used because it provides efficient multidimensional arrays and numerical operations that form the foundation for many data science and machine learning tools in Python.
+
+---
