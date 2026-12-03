@@ -139,3 +139,35 @@ You can run the Python examples using:
 ```bash
 python Python.py
 ```
+
+You can also explore the topic-specific folders and run the examples in a Python environment or Jupyter Notebook.
+
+---
+
+## 📈 My Learning Journey
+
+This repository is part of my continuous journey toward **Data Science, Machine Learning, and Artificial Intelligence**.
+
+By practicing NumPy through practical examples, I am strengthening the numerical computing foundation required for data analysis, scientific computing, and machine learning applications.
+
+---
+
+## 🔗 Connect With Me
+
+| Platform | Profile |
+|---|---|
+| GitHub | [Muhammad-Abubakar147](https://github.com/Muhammad-Abubakar147) |
+| Portfolio | [muhammad-abubakar147.netlify.app](https://muhammad-abubakar147.netlify.app) |
+| LinkedIn | [muhammadabubakar147](https://www.linkedin.com/in/muhammadabubakar147/) |
+
+---
+
+<div align="center">
+
+**Strong foundations create stronger data science skills.**
+
+If you find this repository helpful, please consider giving it a ⭐ on GitHub.
+
+[⭐ Star the Repository](https://github.com/Muhammad-Abubakar147/Numpy)
+
+</div>
