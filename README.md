@@ -76,3 +76,16 @@ Numpy/
 | `Python.py` | Python file containing practical NumPy examples. |
 
 ---
+
+## 🧠 Key Concepts Covered
+
+- Array creation and initialization  
+- Array attributes  
+- Indexing and slicing  
+- Aggregation operations  
+- Aggregation on 2D arrays  
+- Reshaping arrays  
+- Array manipulation  
+- Built-in NumPy functions  
+
+---
