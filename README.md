@@ -114,3 +114,28 @@ By exploring this repository, you can learn how to:
 | Jupyter / Python | Practical implementation and experimentation |
 
 ---
+
+## 🚀 How to Use This Repository
+
+### 1. Clone the Repository
+
+```bash
+git clone [https://github.com/Muhammad-Abubakar147/Numpy.git](https://github.com/Muhammad-Abubakar147/Numpy.git)
+cd Numpy
+```
+
+### 2. Install NumPy
+
+Make sure Python is installed, then install NumPy:
+
+```bash
+pip install numpy
+```
+
+### 3. Run the Examples
+
+You can run the Python examples using:
+
+```bash
+python Python.py
+```
